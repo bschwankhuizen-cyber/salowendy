@@ -33,7 +33,7 @@ SALON = {
     "mail": "info@salonwendy.nl",
     "maps": "https://www.google.com/maps/search/?api=1&query=Uiverstraat+39+7574+BA+Oldenzaal",
 }
-HENNA_PRIJS = "€ 24,00"
+HENNA_PRIJS = "€ 24,50"
 GA4_ID = "G-06DQ66QK3J"  # Google Analytics 4 metings-ID
 
 GROEPEN = [
@@ -45,16 +45,16 @@ GROEPEN = [
         "hero": "Je huid ziet er na de behandeling <em>stralend</em> uit",
         "intro": "Weinig tijd, wel toe aan een frisse huid? Kies een korte gezichtsbehandeling van 30 of 40 minuten.",
         "kaart": "Een frisse, zuivere huid in 30 of 40 minuten.",
-        "vanaf": "€ 32,00",
+        "vanaf": "€ 33,00",
         "duur": "30 – 40 min",
         "icon": "drop",
         "foto": "card-kort.jpg",
         "items": [
-            ("Cucumber treatment", "Mooi, voor de jonge huid", "€ 32,00", "30 minuten", [
+            ("Cucumber treatment", "Mooi, voor de jonge huid", "€ 33,00", "30 minuten", [
                 "In deze korte behandeling wordt je huid goed gereinigd. Je wenkbrauwen worden geëpileerd en onzuiverheden en gerstekorrels worden verwijderd.",
                 "Tot slot wordt een beschermende en verfrissende 24-uurs crème met komkommerextract aangebracht.",
             ]),
-            ("Purifying treatment", "Zuiver, voor de onzuivere / acne huid", "€ 35,50", "40 minuten", [
+            ("Purifying treatment", "Zuiver, voor de onzuivere / acne huid", "€ 36,50", "40 minuten", [
                 "In deze behandeling wordt gewerkt met tea tree producten en er wordt een intensieve peeling gedaan. Wenkbrauwen worden geëpileerd en onzuiverheden worden verwijderd.",
                 "Een reinigend en herstellend kleimasker zorgt ervoor dat de huid er weer rustiger uitziet.",
             ]),
@@ -68,20 +68,20 @@ GROEPEN = [
         "hero": "Na een huidverzorgende behandeling zie je er weer <em>stralend</em> uit",
         "intro": "Kies uit drie heerlijke huidverzorgende behandelingen van 60 minuten, elk met een ontspannende massage en een masker.",
         "kaart": "Drie verzorgende behandelingen met massage en masker.",
-        "vanaf": "€ 51,50",
+        "vanaf": "€ 52,50",
         "duur": "60 min",
         "icon": "leaf",
         "foto": "card-huidverzorging.jpg",
         "items": [
-            ("Aloë Vera treatment", "Hydraterend en herstellend", "€ 51,50", "60 minuten", [
+            ("Aloë Vera treatment", "Hydraterend en herstellend", "€ 52,50", "60 minuten", [
                 "Tijdens deze behandeling geniet je van een heerlijke reiniging en een fijne scrub. Je wenkbrauwen worden geëpileerd en onzuiverheden worden verwijderd.",
                 "Er wordt gewerkt met producten die een hoge concentratie aloë vera bevatten. Aloë vera werkt sterk hydraterend en herstellend. Na een heerlijke ontspannende massage en een masker ziet je huid er weer stralend uit.",
             ]),
-            ("Sensitive & Calming treatment", "Verzachtend en verzorgend", "€ 51,50", "60 minuten", [
+            ("Sensitive & Calming treatment", "Verzachtend en verzorgend", "€ 52,50", "60 minuten", [
                 "Deze behandeling begint met een zachte oppervlakte- en dieptereiniging. Wenkbrauwen worden geëpileerd en onzuiverheden worden verwijderd.",
                 "Er wordt gewerkt met producten die azuleen bevatten, de actieve werkstof uit kamilleolie. Die werkt verzachtend en ontstekingsremmend en maakt deze behandeling geschikt voor de gevoelige, zeer gevoelige en onzuivere huid. Het masker wordt afgestemd op de huidconditie en natuurlijk krijg je ook een heerlijke ontspannende massage.",
             ]),
-            ("Royal Jelly treatment", "Activerend, verbetert de algehele conditie van de huid", "€ 51,50", "60 minuten", [
+            ("Royal Jelly treatment", "Activerend, verbetert de algehele conditie van de huid", "€ 52,50", "60 minuten", [
                 "Er wordt gestart met een zachte reiniging gevolgd door een fijne scrub. Vervolgens worden wenkbrauwen geëpileerd en onzuiverheden verwijderd.",
                 "De Royal Jelly serie is gebaseerd op natuurlijke gelei royale: de koninginnegelei die de bijenkoningin tot voedsel dient. Dit rijke werkstofcomplex zorgt voor een betere doorbloeding, verbeterde elasticiteit en een gladdere, strakkere huid. Na een ontspannende massage en een masker ziet de huid er gezond en fris uit.",
             ]),
@@ -95,16 +95,16 @@ GROEPEN = [
         "hero": "Geniet en ontspan van deze <em>heerlijke</em> behandelingen",
         "intro": "Twee uitgebreide behandelingen van 80 minuten die je huid zichtbaar verbeteren én je helemaal tot rust laten komen.",
         "kaart": "Uitgebreid verwennen én zichtbaar resultaat.",
-        "vanaf": "€ 61,50",
+        "vanaf": "€ 62,50",
         "duur": "80 min",
         "icon": "sparkle",
         "foto": "card-huidverbetering.jpg",
         "items": [
-            ("Myoxinol anti-wrinkle treatment", "Vermindert rimpels & revitaliseert", "€ 61,50", "80 minuten", [
+            ("Myoxinol anti-wrinkle treatment", "Vermindert rimpels & revitaliseert", "€ 62,50", "80 minuten", [
                 "Je geniet van een goede reiniging en een fijne scrub. Nadat je wenkbrauwen zijn geëpileerd en onzuiverheden zijn verwijderd, volgt een heerlijke, ontspannende lomi lomi massage van gelaat, nek, schouders en armen. Een voedend masker wordt aangepast aan je huidtype.",
                 "De belangrijkste werkstoffen zijn Myoxinol, hibiscus en verschillende vitaminen. Myoxinol bestrijdt rimpels op een vergelijkbare manier als botox, maar is plantaardig en onschadelijk. De huid wordt gladder en krijgt een jonge, frisse uitstraling.",
             ]),
-            ("Caviar Gold treatment", "Hydraterend & herstructurerend", "€ 61,50", "80 minuten", [
+            ("Caviar Gold treatment", "Hydraterend & herstructurerend", "€ 62,50", "80 minuten", [
                 "Deze behandeling begint met een warm voetenbad en een nek- en schoudermassage, eventueel ook van de hoofdhuid. Daarna volgt de gezichtsbehandeling: een zachte reiniging, een heerlijke scrub, epileren van de wenkbrauwen en het verwijderen van onzuiverheden.",
                 "Vervolgens geniet je van een ontspannende gelaatsmassage met de ‘precious gold honey’ massagecrème, gevolgd door een voedend masker. Als afsluiting wordt de caviar age defense cream aangebracht. Kaviaarextract, hyaluronzuur en plantaardige extracten activeren de vernieuwing van de huid; hyaluronzuur werkt bovendien sterk hydraterend.",
             ]),
@@ -118,16 +118,16 @@ GROEPEN = [
         "hero": "Geniet van een <em>unieke</em> geurbeleving",
         "intro": "Twee aromatherapiebehandelingen voor het gezicht met de 100% natuurlijke producten van Chi. Geur, warmte en aanraking brengen lichaam en geest in balans.",
         "kaart": "Een bijzondere geurbeleving met warme stenen en Chi-oliën.",
-        "vanaf": "€ 51,50",
+        "vanaf": "€ 52,50",
         "duur": "60 / 85 min",
         "icon": "flower",
         "foto": "card-aroma.jpg",
         "items": [
-            ("A touch of Roses, Lavender of Happiness", "Heerlijke geurbeleving en ontspanning", "€ 51,50", "60 minuten", [
+            ("A touch of Roses, Lavender of Happiness", "Heerlijke geurbeleving en ontspanning", "€ 52,50", "60 minuten", [
                 "In deze behandeling staan geurbeleving en ontspanning voorop. Er wordt gereinigd met een zachte olie, gevolgd door een dieptereiniging met honing. Een lange massage met onder andere zachte penselen en warme stenen zorgt voor ultieme ontspanning. Je sluit af met een verzorgend masker.",
                 "Je kiest zelf je geur: rozen, lavendel of sinaasappel met mandarijn en vanille.",
             ]),
-            ("Special Wellness", "Ontspanning van lichaam en geest, aangepast aan het seizoen", "€ 62,00", "85 minuten", [
+            ("Special Wellness", "Ontspanning van lichaam en geest, aangepast aan het seizoen", "€ 63,00", "85 minuten", [
                 "Een cadeautje voor jezelf! Puur genieten en ontspannen, dat is wat deze behandeling je geeft. Elke twee tot drie maanden wordt de samenstelling aangepast met geuren die bij het seizoen passen.",
                 "Er worden verschillende massages gegeven, bijvoorbeeld van rug, hoofdhuid of armen; de gezichtsmassage hoort er altijd bij. Soms is er een heerlijk voetenbad of wordt de rug gescrubd. Alle producten zijn van Chi en worden door Wendy zelf bereid: een basisolie gemengd met etherische oliën die elk een eigen positief effect hebben op lichaam en geest.",
             ]),
@@ -145,8 +145,8 @@ GEUREN = [
 ]
 
 LOSSE_ONDERDELEN = ["Epileren / harsen wenkbrauwen", "Harsen bovenlip", "Harsen kin / kaakgebied", "Verven wimpers", "Verven wenkbrauwen"]
-PRIJS_ONDERDELEN = [("Eén onderdeel", "€ 14,00"), ("Twee onderdelen", "€ 18,00"), ("Drie onderdelen", "€ 21,00"),
-                    ("Vier onderdelen", "€ 26,00"), ("Vijf onderdelen", "€ 31,50")]
+PRIJS_ONDERDELEN = [("Eén onderdeel", "€ 15,00"), ("Twee onderdelen", "€ 18,50"), ("Drie onderdelen", "€ 21,50"),
+                    ("Vier onderdelen", "€ 26,50"), ("Vijf onderdelen", "€ 32,00")]
 COMBI = [("Eerste onderdeel", "+ € 5,50"), ("Elk volgend onderdeel", "+ € 1,50")]
 HARSEN = [("Onderbenen", "€ 29,50"), ("Hele benen (incl. liezen)", "€ 39,50"), ("Armen", "€ 21,50"),
           ("Oksels", "€ 19,50"), ("Armen en oksels", "€ 35,50")]
@@ -338,7 +338,7 @@ SALON_LD = {
     "image": "https://www.salonwendy.nl/img/landschap.jpg",
     "telephone": "+31541538153",
     "email": "info@salonwendy.nl",
-    "priceRange": "€14 - €62",
+    "priceRange": "€15 - €63",
     "currenciesAccepted": "EUR",
     "address": {"@type": "PostalAddress", "streetAddress": "Uiverstraat 39", "postalCode": "7574 BA",
                 "addressLocality": "Oldenzaal", "addressRegion": "Overijssel", "addressCountry": "NL"},
@@ -413,12 +413,12 @@ PAGE_TITLES = {}
 
 # "Combineer met": verwante pagina's per pagina (interne links)
 KAART = {
-    "/gezichtsbehandelingen/korte-behandelingen/": ("Korte behandelingen", "card-kort", "Frisse, zuivere huid in 30 of 40 minuten · vanaf € 32,00"),
-    "/gezichtsbehandelingen/huidverzorgende-behandelingen/": ("Huidverzorgende behandelingen", "card-huidverzorging", "Met massage en masker · 60 min · € 51,50"),
-    "/gezichtsbehandelingen/huidverbeterende-en-ontspannende-behandelingen/": ("Huidverbeterende behandelingen", "card-huidverbetering", "Zichtbaar resultaat · 80 min · € 61,50"),
-    "/gezichtsbehandelingen/aromatherapie/": ("Aromatherapie", "card-aroma", "Geurbeleving met warme stenen · vanaf € 51,50"),
-    "/overige_behandelingen/": ("Harsen, epileren & verven", "card-benen", "Benen, armen, oksels, wenkbrauwen en wimpers · vanaf € 14,00"),
-    "/henna-wenkbrauwen/": ("Henna wenkbrauwen", "card-henna", "Tot 6 weken volle wenkbrauwen · € 24,00"),
+    "/gezichtsbehandelingen/korte-behandelingen/": ("Korte behandelingen", "card-kort", "Frisse, zuivere huid in 30 of 40 minuten · vanaf € 33,00"),
+    "/gezichtsbehandelingen/huidverzorgende-behandelingen/": ("Huidverzorgende behandelingen", "card-huidverzorging", "Met massage en masker · 60 min · € 52,50"),
+    "/gezichtsbehandelingen/huidverbeterende-en-ontspannende-behandelingen/": ("Huidverbeterende behandelingen", "card-huidverbetering", "Zichtbaar resultaat · 80 min · € 62,50"),
+    "/gezichtsbehandelingen/aromatherapie/": ("Aromatherapie", "card-aroma", "Geurbeleving met warme stenen · vanaf € 52,50"),
+    "/overige_behandelingen/": ("Harsen, epileren & verven", "card-benen", "Benen, armen, oksels, wenkbrauwen en wimpers · vanaf € 15,00"),
+    "/henna-wenkbrauwen/": ("Henna wenkbrauwen", "card-henna", "Tot 6 weken volle wenkbrauwen · € 24,50"),
     "/nagels/": ("Gellak nagels", "header-nagels", "Twee weken of langer mooie nagels · € 26,50"),
     "/kadobon/": ("Kadobon", "header-kadobon", "In elk gewenst bedrag, feestelijk verpakt"),
     "/prijzen/": ("Prijslijst", "aroma-olie", "Alle behandelingen en prijzen op één pagina"),
@@ -690,7 +690,7 @@ FAQ_ALGEMEEN = [
     ("Welke behandelingen kan ik boeken?",
      "Je kunt kiezen uit 9 gezichtsbehandelingen (kort, huidverzorgend, huidverbeterend en aromatherapie), een uitgebreide rugbehandeling, harsen van benen, armen en oksels, epileren en verven van wenkbrauwen en wimpers, henna wenkbrauwen en gellak voor de nagels."),
     ("Wat kost een gezichtsbehandeling?",
-     "Een korte gezichtsbehandeling begint bij € 32,00 (30 minuten). Huidverzorgende behandelingen en de aromatherapie A touch of… kosten € 51,50 (60 minuten), de huidverbeterende behandelingen € 61,50 (80 minuten) en de Special Wellness € 62,00 (85 minuten)."),
+     "Een korte gezichtsbehandeling begint bij € 33,00 (30 minuten). Huidverzorgende behandelingen en de aromatherapie A touch of… kosten € 52,50 (60 minuten), de huidverbeterende behandelingen € 62,50 (80 minuten) en de Special Wellness € 63,00 (85 minuten)."),
     ("Wat als ik verhinderd ben?",
      "Zeg je afspraak dan tijdig af. Niet nagekomen afspraken worden in rekening gebracht."),
     ("Kan ik een kadobon kopen?",
@@ -712,7 +712,7 @@ FAQ_AROMA = [
     ("Wat is het verschil tussen de drie geuren?",
      "A touch of Roses werkt kalmerend en is ook geschikt voor de zeer gevoelige huid. A touch of Lavender is zeer rustgevend en geschikt voor veel huidtypen, ook de vette huid. A touch of Happiness (sinaasappel, mandarijn en vanille) werkt stimulerend, verwarmend en ontspannend en is geschikt voor alle huidtypen."),
     ("Wat is de Special Wellness?",
-     "Een behandeling van 85 minuten (€ 62,00) die elke 2 tot 3 maanden wordt aangepast aan het seizoen. Naast de gezichtsmassage krijg je bijvoorbeeld een massage van rug, hoofdhuid of armen, soms een voetenbad of rugscrub."),
+     "Een behandeling van 85 minuten (€ 63,00) die elke 2 tot 3 maanden wordt aangepast aan het seizoen. Naast de gezichtsmassage krijg je bijvoorbeeld een massage van rug, hoofdhuid of armen, soms een voetenbad of rugscrub."),
     ("Worden er edelstenen gebruikt?",
      "Ja. Tijdens de massage worden bij Roses rozenkwarts, bij Lavender amethist en bij Happiness oranje calciet gebruikt."),
 ]
@@ -720,7 +720,7 @@ FAQ_HARSEN = [
     ("Wat kost harsen van de benen?",
      "Onderbenen harsen kost € 29,50 en hele benen (inclusief liezen) € 39,50."),
     ("Hoe werken de prijzen van de losse onderdelen?",
-     "Voor epileren of harsen van de wenkbrauwen, harsen van bovenlip of kin en verven van wimpers of wenkbrauwen betaal je € 14,00 voor één onderdeel, oplopend tot € 31,50 voor vijf onderdelen."),
+     "Voor epileren of harsen van de wenkbrauwen, harsen van bovenlip of kin en verven van wimpers of wenkbrauwen betaal je € 15,00 voor één onderdeel, oplopend tot € 32,00 voor vijf onderdelen."),
 ]
 FAQ_HENNA = [
     ("Hoe lang blijven henna wenkbrauwen mooi?",
@@ -747,12 +747,12 @@ FAQ_KADOBON = [
 
 # huidtype-wijzer op basis van de behandelbeschrijvingen
 HUIDWIJZER = [
-    ("Jonge huid", "Cucumber treatment", "korte-behandelingen", "€ 32,00 · 30 min"),
-    ("Onzuivere of acne huid", "Purifying treatment", "korte-behandelingen", "€ 35,50 · 40 min"),
-    ("Droge of vochtarme huid", "Aloë Vera of Caviar Gold treatment", "huidverzorgende-behandelingen", "vanaf € 51,50"),
-    ("Gevoelige huid", "Sensitive &amp; Calming treatment", "huidverzorgende-behandelingen", "€ 51,50 · 60 min"),
-    ("Rijpere huid en rimpels", "Myoxinol anti-wrinkle treatment", "huidverbeterende-en-ontspannende-behandelingen", "€ 61,50 · 80 min"),
-    ("Toe aan totale ontspanning", "Aromatherapie of Special Wellness", "aromatherapie", "vanaf € 51,50"),
+    ("Jonge huid", "Cucumber treatment", "korte-behandelingen", "€ 33,00 · 30 min"),
+    ("Onzuivere of acne huid", "Purifying treatment", "korte-behandelingen", "€ 36,50 · 40 min"),
+    ("Droge of vochtarme huid", "Aloë Vera of Caviar Gold treatment", "huidverzorgende-behandelingen", "vanaf € 52,50"),
+    ("Gevoelige huid", "Sensitive &amp; Calming treatment", "huidverzorgende-behandelingen", "€ 52,50 · 60 min"),
+    ("Rijpere huid en rimpels", "Myoxinol anti-wrinkle treatment", "huidverbeterende-en-ontspannende-behandelingen", "€ 62,50 · 80 min"),
+    ("Toe aan totale ontspanning", "Aromatherapie of Special Wellness", "aromatherapie", "vanaf € 52,50"),
 ]
 
 # ---------------------------------------------------------------- pagina's
@@ -771,7 +771,7 @@ def build_home() -> None:
   <div class="card-meta"><span>{g['duur']}</span><span>vanaf <b>{g['vanaf']}</b></span></div>
 </a>""")
     extra_cards = [
-        ("/overige_behandelingen/", "card-benen.jpg", "Harsen &amp; epileren", "Benen, armen en oksels harsen; wenkbrauwen epileren en wimpers verven.", "losse onderdelen", "€ 14,00"),
+        ("/overige_behandelingen/", "card-benen.jpg", "Harsen &amp; epileren", "Benen, armen en oksels harsen; wenkbrauwen epileren en wimpers verven.", "losse onderdelen", "€ 15,00"),
         ("/henna-wenkbrauwen/", "card-henna.jpg", "Henna wenkbrauwen", "Tot wel 6 weken volle, strakke wenkbrauwen met natuurlijke henna.", "20 min", HENNA_PRIJS),
         ("/nagels/", "header-nagels.jpg", "Gellak nagels", "Twee weken (of langer) prachtige, stevige nagels voor elk moment.", "gellak", "€ 26,50"),
     ]
@@ -909,7 +909,7 @@ def build_gezicht() -> None:
     body += f'<section class="section"><div class="wrap">{CALLOUT}' + \
             "".join(group_block(g) for g in GROEPEN) + "</div></section>"
     page("/gezichtsbehandelingen/", "Gezichtsbehandelingen in Oldenzaal",
-         "9 gezichtsbehandelingen in Oldenzaal: kort, huidverzorgend, huidverbeterend en aromatherapie, van € 32,00 tot € 62,00. Vind de behandeling voor jouw huid.",
+         "9 gezichtsbehandelingen in Oldenzaal: kort, huidverzorgend, huidverbeterend en aromatherapie, van € 33,00 tot € 63,00. Vind de behandeling voor jouw huid.",
          body, crumbs=[("Home", "/"), ("Gezichtsbehandelingen", "/gezichtsbehandelingen/")], faq=FAQ_GEZICHT,
          og="header-gezicht", ld=[catalog("Gezichtsbehandelingen", [o for g in GROEPEN for o in group_offers(g)])])
 
@@ -972,7 +972,7 @@ def build_overig() -> None:
   </div>
 </section>"""
     page("/overige_behandelingen/", "Harsen, epileren & verven in Oldenzaal",
-         "Harsen van benen, armen en oksels, epileren en verven van wenkbrauwen en wimpers in Oldenzaal. Losse onderdelen vanaf € 14,00, onderbenen harsen € 29,50.",
+         "Harsen van benen, armen en oksels, epileren en verven van wenkbrauwen en wimpers in Oldenzaal. Losse onderdelen vanaf € 15,00, onderbenen harsen € 29,50.",
          body, og="header-benen", faq=FAQ_HARSEN,
          crumbs=[("Home", "/"), ("Harsen, epileren & verven", "/overige_behandelingen/")],
          ld=[catalog("Harsen, epileren en verven", [offer(f"Losse onderdelen gezicht: {a.lower()}", b) for a, b in PRIJS_ONDERDELEN]
@@ -1139,7 +1139,7 @@ def build_prijzen() -> None:
         + [offer(f"Harsen {a.lower()}", b, url="/overige_behandelingen/") for a, b in HARSEN] \
         + [offer("Henna wenkbrauwen", HENNA_PRIJS, duur="20 min", url="/henna-wenkbrauwen/")] + [offer(a, b, url="/nagels/") for a, b in NAGELS]
     page("/prijzen/", "Prijzen schoonheidssalon Oldenzaal",
-         "Prijslijst van Wendy's Schoonheidssalon in Oldenzaal: gezichtsbehandelingen vanaf € 32,00, harsen vanaf € 19,50, henna € 24,00, gellak € 26,50.",
+         "Prijslijst van Wendy's Schoonheidssalon in Oldenzaal: gezichtsbehandelingen vanaf € 33,00, harsen vanaf € 19,50, henna € 24,50, gellak € 26,50.",
          body, crumbs=[("Home", "/"), ("Prijzen", "/prijzen/")], og="header-aroma",
          faq=[FAQ_ALGEMEEN[3], FAQ_HARSEN[1], FAQ_GEZICHT[2]], ld=[catalog("Prijslijst Wendy's Schoonheidssalon", alle)])
 
@@ -1237,7 +1237,7 @@ def build_seo_files() -> None:
 - E-mail: {SALON['mail']}
 - Website: {SITE}/
 - Producten: Webecos huidverzorging, Chi aromatherapie (100% natuurlijk)
-- Prijzen: van € 14,00 (los onderdeel) tot € 62,00 (Special Wellness, 85 min)
+- Prijzen: van € 15,00 (los onderdeel) tot € 63,00 (Special Wellness, 85 min)
 
 ## Pagina's
 
